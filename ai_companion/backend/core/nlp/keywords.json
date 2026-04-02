@@ -1,0 +1,8 @@
+{
+  "study":    { "keywords": ["physics","maths","math","chemistry","biology","study","read","revision","padhai","tuition"], "default_time": 60 },
+  "break":    { "keywords": ["rest","break","relax","chill","sleep","nap","aram"],                                        "default_time": 30 },
+  "exercise": { "keywords": ["gym","workout","run","yoga","exercise","walk","jogging"],                                   "default_time": 45 },
+  "meal":     { "keywords": ["lunch","dinner","breakfast","eat","food","khana","nashta"],                                 "default_time": 30 },
+  "personal": { "keywords": ["shower","bath","prayer","namaz","pooja","meditate","puja"],                                 "default_time": 20 },
+  "meeting":  { "keywords": ["meeting","call","standup","interview","presentation","class"],                              "default_time": 60 }
+}
